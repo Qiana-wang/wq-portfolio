@@ -1,0 +1,12 @@
+{
+  "name": "wq-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "compress-image": "node scripts/compressImages.js --dir=assets"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.5"
+  }
+}
